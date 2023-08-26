@@ -54,4 +54,6 @@ whereisit_version=2.0.20
 
 # Where do I start?
 
+(click the image to open in a new tab, no idea why it's blurry)
+
 [![A 'wiring diagram' for the mod, showing what to use depending on what you want to do](https://raw.githubusercontent.com/JackFred2/WhereIsIt/master/images/wiring%20diagram.drawio.svg)](https://raw.githubusercontent.com/JackFred2/WhereIsIt/master/images/wiring%20diagram.drawio.svg)
