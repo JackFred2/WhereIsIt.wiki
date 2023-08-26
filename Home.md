@@ -23,6 +23,10 @@ There are 4 main ways of using Where Is It:
 - Outside of your inventory, press the search keybind to search for what is in your hand.
 - Use the command (by default `/whereis`).
 
+### Configuration
+
+You can edit the config in-game using [Mod Menu](https://modrinth.com/mod/modmenu), or in your Minecraft's `config/whereisit.json` file (not recommended).
+
 ## Developers
 
 See [Development](development)
