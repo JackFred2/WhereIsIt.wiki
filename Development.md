@@ -2,28 +2,16 @@ This page is for working with Where Is It, either in contributing to the mod or 
 
 # Set Up
 
-## Authenticating to GitHub Package Registry
-
-See the official documentation: https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-gradle-registry#authenticating-to-github-packages
-
-For a quick guide, see [this gist](https://gist.github.com/JackFred2/4da268bad881db41200c0ebcdab2ff09).
-
-## Adding Where Is It as a dependency
-
 These examples are for a Kotlin buildscript, though a Groovy one should be similar enough.
 
 In your `repositories` block:
 
 ```kotlin
 maven {
-    name = "GitHubPackages: Where Is It"
-    url = URI("https://maven.pkg.github.com/JackFred2/WhereIsIt")
+    name = "JackFredMaven"
+    url = URI("https://maven.jackf.red/releases/")
     content {
-        includeGroup("red.jackf")
-    }
-    credentials {
-        username = properties["gpr.user"]?.toString() ?: System.getenv("GITHUB_ACTOR")
-        password = properties["gpr.key"]?.toString() ?: System.getenv("GITHUB_TOKEN")
+        includeGroupByRegex("red.jackf.*")
     }
 }
 ```
