@@ -44,4 +44,4 @@ whereisit_version=2.1.1+1.20.2
 
 (click the image to open in a new tab, no idea why it's blurry)
 
-[![A 'wiring diagram' for the mod, showing what to use depending on what you want to do](https://github.com/JackFred2/WhereIsIt/blob/1.20.2/images/wiring%20diagram.drawio.svg)](https://github.com/JackFred2/WhereIsIt/blob/1.20.2/images/wiring%20diagram.drawio.svg)
+[![A 'wiring diagram' for the mod, showing what to use depending on what you want to do](https://raw.githubusercontent.com/JackFred2/WhereIsIt/1.20.2/images/wiring%20diagram.drawio.svg)](https://raw.githubusercontent.com/JackFred2/WhereIsIt/1.20.2/images/wiring%20diagram.drawio.svg)
